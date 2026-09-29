@@ -153,6 +153,16 @@ export const projects = [
   },
   {
     id: 7,
+    title: "Business/Corporate Event planning Websites",
+    description:
+      "A responsive website for an event management company in Chicago, IL USA, offering event planning, coordination, and management services — with an online booking system.",  
+    tags: ["React.js", "TypeScript", "tailwindcss", "vite"],
+    featured: true,
+    link: "https://krissieevents.com/",
+    image: "",
+  },
+  {
+    id: 8,
     title: "Business/Corporate Websites",
     description:
       "A responsive full-stack React frontend with modular components and a Node.js/Express backend for booking submissions, including automated branded email notifications to both the business and clients via Nodemailer.",
@@ -162,7 +172,7 @@ export const projects = [
     image: "",
   },
   {
-    id: 8,
+    id: 9,
     title: "VampFi Product Launch Designs",
     description:
       "Created a suite of promotional and interface designs for product launches across digital platforms.",
@@ -172,7 +182,7 @@ export const projects = [
     image: vampfiImage,
   },
   {
-    id: 9,
+    id: 10,
     title: "Filmo Real Estate Campaign",
     description:
       "Designed marketing assets and social media visuals that elevated brand visibility and engagement for a real estate company.",
